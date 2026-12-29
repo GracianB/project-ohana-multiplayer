@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gracianb.github.io/project-ohana/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <loc>https://gracianb.github.io/project-ohana-multiplayer/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://gracianb.github.io/project-ohana-multiplayer/multiplayer.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

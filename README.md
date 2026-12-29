@@ -1,25 +1,26 @@
 <div align="center">
 
-<a href="https://gracianb.github.io/project-ohana/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:071226,40:102A43,78:7EE7FF,100:071226&text=PROJECT%20OHANA&fontColor=F4F3EE&fontSize=56&fontAlignY=34&desc=ISLA%20HOKU%20%C2%B7%20CANVAS%202D%20%C2%B7%20BEB%C3%89%20%E2%86%92%20FORMA%20FINAL&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Project Ohana, isla Hoku, de bebé a forma final"/>
+<a href="https://gracianb.github.io/project-ohana-multiplayer/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:071226,40:102A43,78:7EE7FF,100:071226&text=PROJECT%20OHANA%20MULTIPLAYER&fontColor=F4F3EE&fontSize=48&fontAlignY=34&desc=2%20JUGADORES%20ONLINE%20%C2%B7%20ISLA%20HOKU%20%C2%B7%20WORLD%201&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Project Ohana Multiplayer, edición cooperativa de Isla Hoku"/>
 </a>
 
-<a href="https://gracianb.github.io/project-ohana/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=24&duration=2600&pause=700&color=7EE7FF&center=true&vCenter=true&width=760&height=52&lines=No+te+lo+explico.+P%C3%BAlsalo.;Kilo+%C2%B7+Stitcho+%C2%B7+Chisp%C3%ADn+%C2%B7+Michi+%C2%B7+Drag%C3%B3n;Dino+%C2%B7+Frita+%C2%B7+Pizza+%C2%B7+Yomi+%C2%B7+Cuerno;10+salas+%C2%B7+5+formas+%C2%B7+1+Reina" alt="Elenco y tamaño del juego"/>
+<a href="https://gracianb.github.io/project-ohana-multiplayer/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=24&duration=2600&pause=700&color=7EE7FF&center=true&vCenter=true&width=760&height=52&lines=No+te+lo+explico.+P%C3%BAlsalo.;Kilo+%C2%B7+Stitcho+%C2%B7+Chisp%C3%ADn+%C2%B7+Michi+%C2%B7+Drag%C3%B3n;Dino+%C2%B7+Frita+%C2%B7+Pizza+%C2%B7+Yomi+%C2%B7+Cuerno;2+jugadores+%C2%B7+10+salas+%C2%B7+1+Reina" alt="Elenco y tamaño del juego cooperativo"/>
 </a>
 
 <br/>
 
-<a href="https://gracianb.github.io/project-ohana/"><img src="https://img.shields.io/badge/JUGAR_AHORA-7EE7FF?style=for-the-badge&labelColor=071226" alt="Jugar ahora"/></a>
-<a href="https://gracianb.github.io/systems-lab/"><img src="https://img.shields.io/badge/02-SYSTEMS_LAB-7AF3FF?style=for-the-badge&labelColor=071226" alt="Systems Lab"/></a>
+<a href="https://gracianb.github.io/project-ohana-multiplayer/"><img src="https://img.shields.io/badge/JUGAR_AHORA-7EE7FF?style=for-the-badge&labelColor=071226" alt="Jugar ahora"/></a>
+<a href="https://gracianb.github.io/project-ohana/"><img src="https://img.shields.io/badge/JUEGO_ORIGINAL-C4A574?style=for-the-badge&labelColor=071226" alt="Juego original Project Ohana"/></a>
+<a href="https://github.com/GracianB/project-ohana-multiplayer"><img src="https://img.shields.io/badge/REPO-MULTIPLAYER-7AF3FF?style=for-the-badge&labelColor=071226" alt="Repositorio project-ohana-multiplayer"/></a>
 <a href="https://gracianb.github.io/GracianB/"><img src="https://img.shields.io/badge/00-GRACIANB-C4A574?style=for-the-badge&labelColor=071226" alt="Hub GracianB"/></a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/WORLD_1-7EE7FF?style=flat-square&labelColor=071226" alt="Mundo 1"/>
-<img src="https://img.shields.io/github/stars/GracianB/project-ohana?style=flat-square&label=STARS&color=7EE7FF&labelColor=071226" alt="Estrellas"/>
-<img src="https://img.shields.io/github/last-commit/GracianB/project-ohana?style=flat-square&label=LAST&color=F4F3EE&labelColor=071226" alt="Último commit"/>
-<img src="https://img.shields.io/github/license/GracianB/project-ohana?style=flat-square&color=C4A574&labelColor=071226" alt="Licencia"/>
+<img src="https://img.shields.io/github/stars/GracianB/project-ohana-multiplayer?style=flat-square&label=STARS&color=7EE7FF&labelColor=071226" alt="Estrellas"/>
+<img src="https://img.shields.io/github/last-commit/GracianB/project-ohana-multiplayer?style=flat-square&label=LAST&color=F4F3EE&labelColor=071226" alt="Último commit"/>
+<img src="https://img.shields.io/github/license/GracianB/project-ohana-multiplayer?style=flat-square&color=C4A574&labelColor=071226" alt="Licencia"/>
 <img src="https://img.shields.io/badge/ROOMS-10-F4F3EE?style=flat-square&labelColor=071226" alt="10 salas"/>
 <img src="https://img.shields.io/badge/CAST-10-7EE7FF?style=flat-square&labelColor=071226" alt="10 personajes"/>
 <img src="https://img.shields.io/badge/FORMS-5-F4F3EE?style=flat-square&labelColor=071226" alt="5 formas"/>
@@ -35,7 +36,9 @@
 
 La cinemática de evolución refuerza la identidad de cada héroe y etapa con firmas visuales específicas durante la transformación.
 
-## [Abrir el juego](https://gracianb.github.io/project-ohana/)
+## [Abrir Project Ohana Multiplayer](https://gracianb.github.io/project-ohana-multiplayer/)
+
+Esta es la edición multijugador. El juego original de un jugador está en [Project Ohana](https://gracianb.github.io/project-ohana/).
 
 Nueva partida: bebé, en el Claro. Continuar: tu forma y tu sala. Si la Reina cae, la partida queda como Ohana completado.
 
@@ -245,13 +248,13 @@ Doble clic en `index.html` no arranca: los módulos no cargan por `file://`.
 <td width="42%" valign="top">
 
 <p align="center">
-  <a href="https://github.com/GracianB/project-ohana"><img src="https://img.shields.io/badge/GracianB%2Fproject--ohana-071226?style=for-the-badge&logo=github&logoColor=7EE7FF&labelColor=102A43&color=071226" alt="Repositorio"/></a>
+  <a href="https://github.com/GracianB/project-ohana-multiplayer"><img src="https://img.shields.io/badge/GracianB%2Fproject--ohana--multiplayer-071226?style=for-the-badge&logo=github&logoColor=7EE7FF&labelColor=102A43&color=071226" alt="Repositorio"/></a>
   <br/><br/>
-  <img src="https://img.shields.io/github/stars/GracianB/project-ohana?style=for-the-badge&logo=github&label=estrellas&color=7EE7FF&labelColor=071226" alt="Estrellas"/>
+  <img src="https://img.shields.io/github/stars/GracianB/project-ohana-multiplayer?style=for-the-badge&logo=github&label=estrellas&color=7EE7FF&labelColor=071226" alt="Estrellas"/>
   <br/><br/>
-  <img src="https://img.shields.io/github/license/GracianB/project-ohana?style=for-the-badge&label=licencia&color=C4A574&labelColor=071226" alt="Licencia"/>
+  <img src="https://img.shields.io/github/license/GracianB/project-ohana-multiplayer?style=for-the-badge&label=licencia&color=C4A574&labelColor=071226" alt="Licencia"/>
   <br/><br/>
-  <img src="https://img.shields.io/github/last-commit/GracianB/project-ohana?style=for-the-badge&label=cambio&color=F4F3EE&labelColor=071226" alt="Último cambio"/>
+  <img src="https://img.shields.io/github/last-commit/GracianB/project-ohana-multiplayer?style=for-the-badge&label=cambio&color=F4F3EE&labelColor=071226" alt="Último cambio"/>
 </p>
 
 </td>
@@ -264,7 +267,7 @@ Doble clic en `index.html` no arranca: los módulos no cargan por `file://`.
 <br/>
 
 ```powershell
-cd project-ohana
+cd project-ohana-multiplayer
 python -m http.server 8080
 ```
 
@@ -290,13 +293,13 @@ Nombres, dibujos, salas y poderes son de Ohana. No hay marcas de terceros ni afi
 
 <div align="center">
 
-<a href="https://gracianb.github.io/project-ohana/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7EE7FF,45:102A43,100:071226&reversal=true&text=BEB%C3%89%20%E2%86%92%20FORMA%20FINAL&fontColor=F4F3EE&fontSize=28&fontAlignY=62&animation=fadeIn" width="100%" alt="De bebé a forma final"/>
+<a href="https://gracianb.github.io/project-ohana-multiplayer/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7EE7FF,45:102A43,100:071226&reversal=true&text=2%20JUGADORES%20%C2%B7%20UNA%20MISI%C3%93N&fontColor=F4F3EE&fontSize=28&fontAlignY=62&animation=fadeIn" width="100%" alt="Dos jugadores, una misión"/>
 </a>
 
 <br/>
 
-[Hub](https://gracianb.github.io/GracianB/) · [Systems Lab](https://gracianb.github.io/systems-lab/) · [Experience](https://gracianb.github.io/professional-deck/) · [Yoga](https://gracianb.github.io/yoga-instructor/)
+[Jugar Multiplayer](https://gracianb.github.io/project-ohana-multiplayer/) · [Juego original](https://gracianb.github.io/project-ohana/) · [Hub](https://gracianb.github.io/GracianB/) · [Systems Lab](https://gracianb.github.io/systems-lab/) · [Experience](https://gracianb.github.io/professional-deck/) · [Yoga](https://gracianb.github.io/yoga-instructor/)
 
 <sub>PLAY · Murcia · 2026</sub>
 

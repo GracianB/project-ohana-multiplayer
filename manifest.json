@@ -1,7 +1,7 @@
 {
-  "name": "Project Ohana",
-  "short_name": "Ohana",
-  "description": "Plataformas Canvas 2D · 10 personajes · 5 formas · 10 salas · Evoluciones únicas por personaje · Reina del Nido.",
+  "name": "Project Ohana Multiplayer",
+  "short_name": "Ohana Coop",
+  "description": "Edición cooperativa · 2 jugadores online · 10 personajes · 5 formas · 10 salas · Reina del Nido.",
   "lang": "es",
   "dir": "ltr",
   "start_url": "./",
