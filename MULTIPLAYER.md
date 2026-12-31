@@ -25,3 +25,7 @@ Netlify Blobs tiene consistencia fuerte disponible para lecturas y escrituras co
 - `npm run release:check`
 
 La prueba Playwright de dos contextos valida el flujo de sala y movimiento a través del endpoint simulado; no equivale a dos dispositivos físicos ni a una URL pública.
+
+## Nota de divergencia (31 dic 2026)
+
+Auditoría de limpieza: este repo (caché `ohana-223`, 213 tests) comparte 222 rutas con `project-ohana` (caché ohana-824 en esa fecha): 113 idénticas y 109 divergentes; 11 rutas solo existen aquí (incl. `MULTIPLAYER.md`, arte heredado `characters/art/lilo.js`/`stitch.js`/`pikachu.js` y sprites propios) y el principal tiene 1.352 rutas que aquí no están. La sincronización con el principal (o archivar) es decisión pendiente de Gracián; no se copia el principal encima sin esa decisión, porque la capa de salas/red (`netlify/lib/room-service.mjs`, `multiplayer.js`) es única de este repo.

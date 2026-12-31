@@ -1,3 +1,5 @@
+> **Documento histórico** (anterior a la edición multiplayer actual; se conserva como registro, no como estado vigente). Estado actual: ver `MULTIPLAYER.md` y `README.md`.
+
 # Qué está cerrado y qué no
 
 Cerrado:

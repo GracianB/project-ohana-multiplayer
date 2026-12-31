@@ -1,3 +1,5 @@
+> **Documento histórico** (anterior a la edición multiplayer actual; se conserva como registro, no como estado vigente). Estado actual: ver `MULTIPLAYER.md` y `README.md`.
+
 # OHANA Multiplayer Upgrade
 
 Aplicar este ZIP sobre la raiz de `D:\GitHub\project-ohana-multiplayer`.

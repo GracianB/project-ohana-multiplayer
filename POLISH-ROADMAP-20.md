@@ -1,3 +1,5 @@
+> **Documento histórico** (anterior a la edición multiplayer actual; se conserva como registro, no como estado vigente). Estado actual: ver `MULTIPLAYER.md` y `README.md`.
+
 # OHANA · POLISH ROADMAP 20 FASES
 
 Objetivo: convertir Mundo 1 en una experiencia cerrada, legible y agradable de jugar, sin sacrificar las 10 salas, los 10 héroes, las 5 formas ni el combate existente.
