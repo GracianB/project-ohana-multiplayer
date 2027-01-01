@@ -32,3 +32,13 @@ Auditoría de limpieza: este repo (caché `ohana-223`, 213 tests) comparte 222 r
 
 ## Capa 1 de sincronización (ohana-224)
 Portado del principal sin tocar la capa de salas propia: rate-limit por IP de salas (`netlify/lib/room-rate-limit.mjs`, create 20/min y join 60/min, IP nunca almacenada —solo hash truncado en la clave—, 429 con `retry-after: 60`) e identidad de arte canónica kilo/stitcho/chispin, con `lilo.js`/`stitch.js`/`pikachu.js` como alias de lectura para clientes y partidas antiguos. Guardas en `tests/room-rate-limit.test.js` e `tests/identity-art.test.js`. Pendiente en capas siguientes: guardián de sintaxis y motor (109 rutas divergentes, revisión una a una).
+
+## Capa 2 de sincronización (ohana-225)
+
+Guardián de sintaxis de módulos portado del principal (`tests/runtime-syntax.test.js`,
+parsea los 88 módulos runtime sin ejecutarlos) y cabeceras de seguridad Netlify
+idénticas a las del principal (Referrer-Policy, X-Content-Type-Options,
+Permissions-Policy; sin CSP por los scripts inline, como allí). Inventario
+innerHTML revisado: 10 usos en runtime, todos con datos internos constantes;
+los datos de sala/jugador se pintan con textContent. Guardián en
+`tests/security-headers.test.js` fija cabeceras e inventario.
