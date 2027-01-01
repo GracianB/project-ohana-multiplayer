@@ -28,6 +28,8 @@
 
 </div>
 
+> **In English:** the co-op edition of Project OHANA. Two players, synchronized combat, character abilities, evolution and boss encounters — playable in the browser, no installation. The single-player original lives in [Project Ohana](https://gracianb.github.io/project-ohana/).
+
 ---
 
 <div align="center">

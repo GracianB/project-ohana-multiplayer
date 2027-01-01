@@ -1,5 +1,6 @@
 import { getStore } from "@netlify/blobs";
 import { createRoomService, RoomError } from "../lib/room-service.mjs";
+import { reserveRoomAction, clientIp } from "../lib/room-rate-limit.mjs";
 
 const headers = {
   "content-type": "application/json; charset=utf-8",
@@ -19,7 +20,12 @@ export default async function handler(request: Request) {
   if (!body || typeof body !== "object" || Array.isArray(body)) return respond({ error: { code: "INVALID_BODY", message: "Solicitud no válida." } }, 400);
 
   try {
-    const service = createRoomService(getStore("ohana-multiplayer-rooms"));
+    const rooms = getStore("ohana-multiplayer-rooms");
+    // Unauthenticated actions get a per-IP budget (create spam / code guessing).
+    if (body.action === "create" || body.action === "join") {
+      await reserveRoomAction(rooms, body.action, clientIp(request));
+    }
+    const service = createRoomService(rooms);
     let data;
     switch (body.action) {
       case "create": data = await service.create(); break;
@@ -37,7 +43,10 @@ export default async function handler(request: Request) {
     }
     return respond({ data });
   } catch (error) {
-    if (error instanceof RoomError) return respond({ error: { code: error.code, message: error.message } }, error.status);
+    if (error instanceof RoomError) {
+      const extra = error.status === 429 ? { "retry-after": "60" } : {};
+      return new Response(JSON.stringify({ error: { code: error.code, message: error.message } }), { status: error.status, headers: { ...headers, ...extra } });
+    }
     console.error("[ohana-multiplayer] game function error", error);
     return respond({ error: { code: "SERVER_ERROR", message: "No se pudo actualizar la sala." } }, 500);
   }

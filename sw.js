@@ -1,4 +1,4 @@
-const VERSION = "ohana-223";
+const VERSION = "ohana-224";
 const CACHE = "ohana-static-" + VERSION;
 const PRECACHE = [
   "./",

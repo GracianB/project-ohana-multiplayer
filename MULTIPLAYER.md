@@ -29,3 +29,6 @@ La prueba Playwright de dos contextos valida el flujo de sala y movimiento a tra
 ## Nota de divergencia (31 dic 2026)
 
 Auditoría de limpieza: este repo (caché `ohana-223`, 213 tests) comparte 222 rutas con `project-ohana` (caché ohana-824 en esa fecha): 113 idénticas y 109 divergentes; 11 rutas solo existen aquí (incl. `MULTIPLAYER.md`, arte heredado `characters/art/lilo.js`/`stitch.js`/`pikachu.js` y sprites propios) y el principal tiene 1.352 rutas que aquí no están. La sincronización con el principal (o archivar) es decisión pendiente de Gracián; no se copia el principal encima sin esa decisión, porque la capa de salas/red (`netlify/lib/room-service.mjs`, `multiplayer.js`) es única de este repo.
+
+## Capa 1 de sincronización (ohana-224)
+Portado del principal sin tocar la capa de salas propia: rate-limit por IP de salas (`netlify/lib/room-rate-limit.mjs`, create 20/min y join 60/min, IP nunca almacenada —solo hash truncado en la clave—, 429 con `retry-after: 60`) e identidad de arte canónica kilo/stitcho/chispin, con `lilo.js`/`stitch.js`/`pikachu.js` como alias de lectura para clientes y partidas antiguos. Guardas en `tests/room-rate-limit.test.js` e `tests/identity-art.test.js`. Pendiente en capas siguientes: guardián de sintaxis y motor (109 rutas divergentes, revisión una a una).

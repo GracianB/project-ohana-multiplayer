@@ -4,7 +4,7 @@
 // ============================================================================
 
 import kilo from "./kilo.js";
-import stitch from "./stitch.js";
+import stitcho from "./stitcho.js";
 import chispin from "./chispin.js";
 import cat from "./cat.js";
 import dragon from "./dragon.js";
@@ -18,8 +18,8 @@ const ART = Object.freeze({
   kilo,
   lilo: kilo,
 
-  stitch,
-  stitcho: stitch,
+  stitcho,
+  stitch: stitcho,
 
   chispin,
   pikachu: chispin,
