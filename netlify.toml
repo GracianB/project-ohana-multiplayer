@@ -4,3 +4,13 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# Cabeceras de seguridad (capa 2, portadas del principal, auditoria 30-12-2026).
+# Sin CSP: el juego usa scripts inline en index.html y Canvas; una CSP estricta
+# romperia el arranque y una permisiva no aportaria. CSP con nonces, aparte.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
